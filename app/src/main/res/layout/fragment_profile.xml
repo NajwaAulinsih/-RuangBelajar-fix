@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+    android:background="@color/cream">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Profil Saya" android:textSize="25sp" android:textStyle="bold" android:textColor="@color/brown" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Kenalan dengan ruang belajarmu ♡" android:textSize="13sp" android:textColor="@color/brown"
+            android:layout_marginTop="5dp" android:layout_marginBottom="22dp" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:cardCornerRadius="22dp" app:cardBackgroundColor="@color/peach"
+            app:cardElevation="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center" android:padding="26dp">
+                <TextView android:layout_width="64dp" android:layout_height="64dp" android:gravity="center"
+                    android:background="@drawable/bg_avatar" android:text="✦" android:textSize="30sp" android:textColor="@color/terracotta" />
+                <TextView android:id="@+id/username" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="Mahasiswa" android:gravity="center"
+                    android:textSize="23sp" android:textStyle="bold" android:textColor="@color/brown"
+                    android:layout_marginTop="12dp" />
+                <TextView android:id="@+id/description" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center" android:text="Semangat belajar setiap hari!"
+                    android:textColor="@color/brown" android:textSize="13sp" android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Aktivitas Belajar" android:textColor="@color/brown" android:textSize="18sp"
+            android:textStyle="bold" android:layout_marginTop="26dp" android:layout_marginBottom="12dp" />
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:cardCornerRadius="18dp" app:cardBackgroundColor="@android:color/white"
+            app:strokeColor="@color/peach" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="18dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="✎  Catatan belajarku" android:textSize="16sp" android:textStyle="bold" android:textColor="@color/brown" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Simpan ide, rangkuman, dan hal penting dari kelas." android:textSize="13sp"
+                    android:textColor="@color/brown" android:layout_marginTop="6dp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnNotes"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:text="Buka Catatan" android:textAllCaps="false"
+                    app:cornerRadius="14dp" app:backgroundTint="@color/terracotta" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnReferensi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Referensi Belajar Online" android:textAllCaps="false" app:cornerRadius="14dp" app:backgroundTint="@color/terracotta" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnLogout"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Keluar Akun" android:textAllCaps="false"
+            app:cornerRadius="14dp" app:backgroundTint="@color/terracotta" />
+    </LinearLayout>
+</ScrollView>

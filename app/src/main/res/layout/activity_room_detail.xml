@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/cream">
+ <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar" android:layout_width="0dp" android:layout_height="56dp" android:background="@color/cream" app:title="Detail Room" app:titleTextColor="@color/brown" app:navigationIcon="@drawable/ic_back_brown" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+ <ScrollView android:layout_width="0dp" android:layout_height="0dp" android:clipToPadding="false" android:paddingBottom="10dp" app:layout_constraintTop_toBottomOf="@id/toolbar" app:layout_constraintBottom_toTopOf="@id/btnJoin" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingBottom="24dp" android:orientation="vertical">
+     <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="26dp" app:cardElevation="0dp" app:cardBackgroundColor="@color/peach">
+       <ImageView android:layout_width="match_parent" android:layout_height="170dp" android:scaleType="centerCrop" android:src="@drawable/illustration_room" android:contentDescription="Ilustrasi meja belajar dengan laptop"/>
+     </com.google.android.material.card.MaterialCardView>
+     <TextView android:id="@+id/tvRoomCategory" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="PEMROGRAMAN MOBILE" android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.09" android:textColor="@color/terracotta"/>
+     <TextView android:id="@+id/roomTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="Pemrograman Mobile - Kelas A" android:textColor="@color/brown" android:textSize="25sp" android:textStyle="bold"/>
+     <TextView android:id="@+id/roomInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="142 anggota • 18 online" android:textSize="12sp" android:textColor="@color/muted_brown"/>
+     <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15dp" app:cardCornerRadius="14dp" app:cardBackgroundColor="@color/soft_peach" app:cardElevation="0dp">
+       <TextView android:id="@+id/tvRoomTags" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:text="Kotlin • Android Studio • Tugas" android:textColor="@color/terracotta_dark" android:textStyle="bold" android:textSize="12sp" />
+     </com.google.android.material.card.MaterialCardView>
+     <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26dp" android:text="Tentang Room" android:textColor="@color/brown" android:textSize="19sp" android:textStyle="bold" />
+     <TextView android:id="@+id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Belajar bersama di ruang diskusi." android:textColor="@color/muted_brown" android:textSize="14sp" android:lineSpacingExtra="5dp"/>
+     <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" app:cardCornerRadius="20dp" app:cardBackgroundColor="@color/white" app:cardElevation="0dp" app:strokeColor="@color/card_line" app:strokeWidth="1dp">
+       <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="18dp" android:orientation="vertical">
+         <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Admin Room" android:textColor="@color/brown" android:textSize="17sp" android:textStyle="bold"/>
+         <TextView android:id="@+id/admin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Dimas • Nayla • Raka" android:textColor="@color/terracotta_dark" android:textSize="14sp"/>
+         <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/card_line" android:layout_marginTop="17dp" android:layout_marginBottom="17dp"/>
+         <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Topik yang sedang dibahas" android:textColor="@color/brown" android:textStyle="bold" android:textSize="17sp"/>
+         <TextView android:id="@+id/topics" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="• Pengenalan Kotlin&#10;• Layout dan UI Android&#10;• Tugas Praktikum" android:lineSpacingExtra="9dp" android:textSize="13sp" android:textColor="@color/muted_brown"/>
+       </LinearLayout>
+     </com.google.android.material.card.MaterialCardView>
+     <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Diskusi lebih seru kalau bersama. Gabung sekarang dan mulailah bertanya!" android:textSize="12sp" android:textColor="@color/muted_brown" android:gravity="center"/>
+   </LinearLayout>
+ </ScrollView>
+ <com.google.android.material.button.MaterialButton android:id="@+id/btnJoin" android:layout_width="0dp" android:layout_height="56dp" android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginBottom="14dp" android:text="Gabung Room" android:textAllCaps="false" android:textSize="15sp" app:backgroundTint="@color/terracotta" app:cornerRadius="17dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
+

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/cream" android:clipToPadding="false">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="18dp" android:paddingBottom="26dp" android:orientation="vertical">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+      <ImageView android:layout_width="38dp" android:layout_height="38dp" android:contentDescription="Logo RuangBelajar" android:src="@drawable/ic_ruangbelajar_brand"/>
+      <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:text="RuangBelajar" android:textSize="21sp" android:textStyle="bold" android:textColor="@color/brown"/>
+      <TextView android:layout_width="39dp" android:layout_height="39dp" android:gravity="center" android:text="✦" android:textSize="19sp" android:textColor="@color/terracotta" android:background="@drawable/bg_search"/>
+   </LinearLayout>
+   <TextView android:id="@+id/greeting" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Halo, Mahasiswa!" android:textSize="28sp" android:textStyle="bold" android:textColor="@color/brown" />
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Mari temukan ruang belajar yang cocok untukmu." android:textSize="14sp" android:lineSpacingExtra="2dp" android:textColor="@color/muted_brown"/>
+   <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:hint="Cari mata kuliah atau nama room" app:startIconDrawable="@drawable/ic_nav_search" app:startIconTint="@color/terracotta" app:boxBackgroundMode="outline" app:boxBackgroundColor="@color/white" app:boxStrokeColor="@color/beige_deep" app:boxCornerRadiusTopStart="17dp" app:boxCornerRadiusTopEnd="17dp" app:boxCornerRadiusBottomStart="17dp" app:boxCornerRadiusBottomEnd="17dp">
+     <com.google.android.material.textfield.TextInputEditText android:id="@+id/etSearch" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:textSize="13sp"/>
+   </com.google.android.material.textfield.TextInputLayout>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="Apa yang mau dipelajari?" android:textSize="17sp" android:textStyle="bold" android:textColor="@color/brown"/>
+   <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:fillViewport="false" android:scrollbars="none">
+     <com.google.android.material.chip.ChipGroup android:id="@+id/homeCategories" android:layout_width="wrap_content" android:layout_height="wrap_content" app:singleSelection="true" app:selectionRequired="true" app:chipSpacing="8dp">
+       <com.google.android.material.chip.Chip android:id="@+id/homeAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Semua" android:checked="true" android:checkable="true" app:chipBackgroundColor="@color/chip_bg_selector" android:textColor="@color/chip_text_selector" app:checkedIconVisible="false" app:chipStrokeColor="@color/card_line" app:chipStrokeWidth="1dp" />
+       <com.google.android.material.chip.Chip android:id="@+id/homeMobile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mobile" android:checkable="true" app:chipBackgroundColor="@color/chip_bg_selector" android:textColor="@color/chip_text_selector" app:checkedIconVisible="false" app:chipStrokeColor="@color/card_line" app:chipStrokeWidth="1dp" />
+       <com.google.android.material.chip.Chip android:id="@+id/homeBasis" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Basis Data" android:checkable="true" app:chipBackgroundColor="@color/chip_bg_selector" android:textColor="@color/chip_text_selector" app:checkedIconVisible="false" app:chipStrokeColor="@color/card_line" app:chipStrokeWidth="1dp" />
+       <com.google.android.material.chip.Chip android:id="@+id/homeStat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Statistika" android:checkable="true" app:chipBackgroundColor="@color/chip_bg_selector" android:textColor="@color/chip_text_selector" app:checkedIconVisible="false" app:chipStrokeColor="@color/card_line" app:chipStrokeWidth="1dp" />
+     </com.google.android.material.chip.ChipGroup>
+   </HorizontalScrollView>
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25dp" android:gravity="center_vertical">
+     <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Rekomendasi Room" android:textSize="20sp" android:textStyle="bold" android:textColor="@color/brown"/>
+     <TextView android:id="@+id/btnExplore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lihat semua  ›" android:textStyle="bold" android:textSize="12sp" android:padding="8dp" android:textColor="@color/terracotta" />
+   </LinearLayout>
+   <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvRooms" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" android:clipToPadding="false" android:layout_marginTop="9dp" />
+   <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" app:cardCornerRadius="22dp" app:cardElevation="0dp" app:cardBackgroundColor="@color/peach">
+     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="20dp" android:orientation="vertical">
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Belajar bareng, lebih terarah ✦" android:textSize="17sp" android:textStyle="bold" android:textColor="@color/terracotta_dark"/>
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Temukan teman diskusi, tukar pemahaman, dan buat setiap sesi belajar lebih bermakna." android:textSize="13sp" android:lineSpacingExtra="3dp" android:textColor="@color/brown"/>
+     </LinearLayout>
+   </com.google.android.material.card.MaterialCardView>
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:orientation="horizontal" android:gravity="center_vertical">
+     <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Punya materi penting? Simpan dulu di Catatan." android:textColor="@color/muted_brown" android:textSize="12sp"/>
+     <TextView android:id="@+id/btnNotesShortcut" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Catatan  ›" android:textStyle="bold" android:padding="10dp" android:textColor="@color/terracotta" android:textSize="13sp"/>
+   </LinearLayout>
+ </LinearLayout>
+</ScrollView>
+

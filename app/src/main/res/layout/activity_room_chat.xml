@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/cream">
+ <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="56dp" android:background="@color/cream" app:title="Room Chat" app:titleTextColor="@color/brown" app:navigationIcon="@drawable/ic_back_brown"/>
+ <com.google.android.material.tabs.TabLayout android:id="@+id/tabChat" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/cream" app:tabMode="fixed" app:tabIndicatorColor="@color/terracotta" app:tabIndicatorFullWidth="false" app:tabTextColor="@color/muted_brown" app:tabSelectedTextColor="@color/terracotta"/>
+ <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvMessages" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:padding="16dp" android:clipToPadding="false"/>
+ <LinearLayout android:id="@+id/messageComposer" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/white" android:gravity="center_vertical" android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="8dp" android:paddingBottom="8dp" android:orientation="horizontal">
+   <com.google.android.material.textfield.TextInputLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Tulis pesan..." app:boxBackgroundMode="outline" app:boxStrokeColor="@color/beige_deep" app:boxCornerRadiusTopStart="22dp" app:boxCornerRadiusTopEnd="22dp" app:boxCornerRadiusBottomStart="22dp" app:boxCornerRadiusBottomEnd="22dp">
+     <com.google.android.material.textfield.TextInputEditText android:id="@+id/etMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences|textMultiLine" android:maxLines="4" android:textSize="13sp"/>
+   </com.google.android.material.textfield.TextInputLayout>
+   <com.google.android.material.button.MaterialButton android:id="@+id/btnSend" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_marginStart="9dp" android:text="Kirim" android:textAllCaps="false" app:cornerRadius="18dp" app:backgroundTint="@color/terracotta"/>
+ </LinearLayout>
+</LinearLayout>
+

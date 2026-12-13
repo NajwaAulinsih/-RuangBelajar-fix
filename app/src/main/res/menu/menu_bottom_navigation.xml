@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:title="Beranda" android:icon="@drawable/ic_nav_home" />
+    <item android:id="@+id/nav_explore" android:title="Jelajahi" android:icon="@drawable/ic_nav_search" />
+    <item android:id="@+id/nav_myrooms" android:title="Room Saya" android:icon="@drawable/ic_nav_rooms" />
+    <item android:id="@+id/nav_notes" android:title="Catatan" android:icon="@drawable/ic_nav_notes" />
+    <item android:id="@+id/nav_profile" android:title="Profil" android:icon="@drawable/ic_nav_profile" />
+</menu>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+ android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="20dp" app:cardBackgroundColor="@color/white" app:cardElevation="0dp" app:strokeColor="@color/card_line" app:strokeWidth="1dp">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="13dp" android:gravity="center_vertical" android:orientation="horizontal">
+   <com.google.android.material.card.MaterialCardView android:id="@+id/iconTile" android:layout_width="56dp" android:layout_height="56dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="@color/soft_peach" app:cardElevation="0dp">
+     <TextView android:id="@+id/tvRoomIcon" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="⌘" android:textStyle="bold" android:textSize="24sp" android:textColor="@color/terracotta"/>
+   </com.google.android.material.card.MaterialCardView>
+   <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+     <TextView android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pemrograman Mobile - Kelas A" android:textColor="@color/brown" android:textStyle="bold" android:textSize="14sp" android:maxLines="2" android:ellipsize="end"/>
+     <TextView android:id="@+id/tvSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="142 anggota • 10 online" android:textColor="@color/muted_brown" android:textSize="11sp"/>
+     <TextView android:id="@+id/tvTags" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:text="Kotlin • Android Studio • Tugas" android:textColor="@color/terracotta_dark" android:textSize="10sp" android:maxLines="1" android:ellipsize="end"/>
+   </LinearLayout>
+   <TextView android:layout_width="21dp" android:layout_height="wrap_content" android:text="›" android:textSize="25sp" android:gravity="center" android:textColor="@color/terracotta"/>
+ </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
